@@ -8,4 +8,4 @@ Version 6 is a spring-cleaning release with a focus on performance. It also remo
 * The `Downloader` is no longer public
 * The `progress` closure has been deleted
 * `DisplayOption.withTransition` is gone
-* The concept of the download token has been removed
+* The concept of the download token has been removed and instead replaced by a `Download<UIImage>` type that you can use to cancel a running download if needed
